@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Dasun Gunasekara - BSc (Hons) in Information Technology Undergraduate & Full-Stack Web Developer based in Colombo, Sri Lanka." />
+  <title>Dasun Gunasekara • Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Custom Cursor -->
+  <div id="custom-cursor-dot"></div>
+  <div id="custom-cursor-glow"></div>
+
+  <!-- Interactive Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <header id="home">
+    <nav class="navbar">
+      <div class="logo">Dasun<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <div class="hero-text" data-reveal="fade-right">
+          <span class="welcome-tag"><i class="fas fa-circle-dot pulse-tag"></i> Open for Internships</span>
+          <h1>Hello, I'm <br><span class="gradient-text">Dasun Gunasekara</span></h1>
+          <p class="tagline"><span class="role-cycle" id="roleText">Full-Stack Web Developer</span></p>
+          <div class="hero-buttons">
+            <a href="Dasun_Gunasekara_CV (3).pdf" download class="btn primary magnetic-btn">
+              Download CV <i class="fas fa-download"></i>
+            </a>
+            <a href="#contact" class="btn outline magnetic-btn">Get in Touch <i class="fas fa-paper-plane"></i></a>
+          </div>
+          <div class="hero-highlights" data-reveal="fade-up" data-delay="150">
+            <div class="highlight-chip">
+              <span class="highlight-value"><i class="fas fa-graduation-cap"></i> BSc (Hons) IT</span>
+              <span class="highlight-label">Undergraduate</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-value"><i class="fas fa-layer-group"></i> Full-Stack</span>
+              <span class="highlight-label">Java & MERN</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-value"><i class="fas fa-map-pin"></i> Colombo</span>
+              <span class="highlight-label">Based in Sri Lanka</span>
+            </div>
+          </div>
+        </div>
+        <div class="profile-container" data-reveal="fade-left">
+          <div class="profile-glow"></div>
+          <div class="floating-badge floating-badge-top">
+            <i class="fas fa-code"></i>
+            <span>Full-Stack Dev</span>
+          </div>
+          <div class="profile-emoji" id="profile-emoji">🚀</div>
+          <img src="Dasun.png" alt="Dasun Gunasekara" class="profile-photo" loading="lazy" />
+          <div class="floating-badge floating-badge-bottom">
+            <i class="fas fa-check-circle"></i>
+            <span>Available for Hire</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <div class="scroll-down-wrapper" data-reveal="fade-up" data-delay="300">
+        <a href="#about" class="scroll-down-btn" aria-label="Scroll down to About section">
+          <span class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </span>
+          <span class="scroll-text">Explore Portfolio</span>
+          <span class="scroll-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bento Grid Section (About & Expertise) -->
+    <section id="about" class="section">
+      <h2 data-reveal="fade-up">About & Expertise</h2>
+      <div class="bento-grid">
+
+        <!-- Card 1: Main Bio -->
+        <div class="bento-card bento-bio" data-reveal="fade-up">
+          <div class="bento-card-inner">
+            <div class="card-icon"><i class="fas fa-user-astronaut"></i></div>
+            <h3>Who I Am</h3>
+            <p>I’m an <strong>undergraduate pursuing a BSc (Hons) in Information Technology</strong> based in <strong>Colombo, Sri Lanka</strong>, passionate about software engineering and modern full-stack web development.</p>
+            <p>With hands-on experience building robust applications using <strong>Java, Spring Boot, Node.js, React.js</strong>, and multi-database systems (MySQL, PostgreSQL, MongoDB), I focus on clean code, scalability, and seamless user experiences.</p>
+            <p class="status-text"><span class="pulse-dot"></span> Eager to leverage problem-solving skills in a Software Engineering Internship.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Location & Live Clock -->
+        <div class="bento-card bento-location" data-reveal="fade-up" data-delay="100">
+          <div class="bento-card-inner">
+            <div class="card-icon"><i class="fas fa-globe-asia"></i></div>
+            <h3>Location</h3>
+            <p class="location-name">Colombo, Sri Lanka</p>
+            <p class="location-sub">Western Province</p>
+            <div id="local-clock" class="clock-display">00:00:00 PM</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Quick Stats / Highlights -->
+        <div class="bento-card bento-stats" data-reveal="fade-up" data-delay="200">
+          <div class="bento-card-inner">
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Core Competencies</h3>
+            <div class="stats-mini-grid">
+              <div class="stat-mini-item">
+                <span class="stat-num">4+</span>
+                <span class="stat-lbl">Full-Stack Projects</span>
+              </div>
+              <div class="stat-mini-item">
+                <span class="stat-num">5+</span>
+                <span class="stat-lbl">Tech Stacks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Soft Skills & Philosophy -->
+        <div class="bento-card bento-strengths" data-reveal="fade-up" data-delay="250">
+          <div class="bento-card-inner">
+            <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Soft Skills & Work Ethic</h3>
+            <ul class="strength-list">
+              <li><i class="fas fa-puzzle-piece"></i> Problem Solving & Critical Thinking</li>
+              <li><i class="fas fa-users-gear"></i> Team Collaboration & Leadership</li>
+              <li><i class="fas fa-comments"></i> Effective Communication</li>
+              <li><i class="fas fa-clock-rotate-left"></i> Time Management & Adaptability</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 data-reveal="fade-up">Technical Skills</h2>
+      <div class="skills-wrapper" data-reveal="fade-up">
+        
+        <div class="skill-category-card">
+          <div class="category-header">
+            <i class="fas fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fab fa-java"></i> Java</span>
+            <span class="tech-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+            <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="tech-tag"><i class="fas fa-c"></i> C</span>
+            <span class="tech-tag"><i class="fas fa-code"></i> C++</span>
+            <span class="tech-tag"><i class="fas fa-database"></i> SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="category-header">
+            <i class="fas fa-desktop"></i>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fab fa-react"></i> React.js</span>
+            <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="tech-tag"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+            <span class="tech-tag"><i class="fas fa-paint-brush"></i> Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="category-header">
+            <i class="fas fa-server"></i>
+            <h3>Backend Development</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fas fa-leaf"></i> Spring Boot</span>
+            <span class="tech-tag"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="tech-tag"><i class="fas fa-cubes"></i> Express.js</span>
+            <span class="tech-tag"><i class="fas fa-network-wired"></i> RESTful APIs</span>
+            <span class="tech-tag"><i class="fab fa-python"></i> Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="category-header">
+            <i class="fas fa-database"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fas fa-database"></i> MySQL</span>
+            <span class="tech-tag"><i class="fas fa-database"></i> PostgreSQL</span>
+            <span class="tech-tag"><i class="fas fa-leaf"></i> MongoDB</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="category-header">
+            <i class="fas fa-tools"></i>
+            <h3>Developer Tools</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="tech-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="tech-tag"><i class="fas fa-code"></i> VS Code</span>
+            <span class="tech-tag"><i class="fas fa-laptop-code"></i> IntelliJ IDEA</span>
+            <span class="tech-tag"><i class="fas fa-paper-plane"></i> Postman</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <h2 data-reveal="fade-up">Education</h2>
+      <div class="timeline-container" data-reveal="fade-up">
+        
+        <div class="timeline-card">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2024 – Present</span>
+            <h3>BSc (Hons) in Information Technology</h3>
+            <p class="timeline-institution"><i class="fas fa-university"></i> Colombo, Sri Lanka</p>
+            <p class="timeline-desc">Undergraduate degree program focused on Software Engineering, Data Structures, Web Applications, Database Management, and Cloud Systems.</p>
+          </div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-icon"><i class="fas fa-award"></i></div>
+          <div class="timeline-content">
+            <span class="timeline-year">G.C.E. Advanced Level</span>
+            <h3>G.C.E. Advanced Level (A/L)</h3>
+            <p class="timeline-institution"><i class="fas fa-building-columns"></i> Dharmapala Vidyalaya, Pannipitiya</p>
+            <p class="timeline-desc">Successfully completed G.C.E. Advanced Level examinations in Physical Science & Technology Stream.</p>
+          </div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-icon"><i class="fas fa-certificate"></i></div>
+          <div class="timeline-content">
+            <span class="timeline-year">G.C.E. Ordinary Level</span>
+            <h3>G.C.E. Ordinary Level (O/L)</h3>
+            <p class="timeline-institution"><i class="fas fa-school"></i> Dharmapala Vidyalaya, Pannipitiya</p>
+            <p class="timeline-desc">Successfully passed G.C.E. Ordinary Level examinations with academic distinction in core subjects including Mathematics, Science, and English.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2 data-reveal="fade-up">Academic & Featured Projects</h2>
+      
+      <!-- Project Filter Buttons -->
+      <div class="filter-container" data-reveal="fade-up">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="java">Java / Spring Boot</button>
+        <button class="filter-btn" data-filter="mern">MERN / React</button>
+        <button class="filter-btn" data-filter="python">Python / Flask</button>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- Project 1: Nanasa LMS -->
+        <div class="project-item" data-category="java mern" data-reveal="fade-up">
+          <div class="project-image">
+            <img src="nanasa.png" alt="Nanasa Learning Management System" loading="lazy" />
+            <div class="project-overlay">
+              <button class="btn-quick-view" onclick="openProjectModal('nanasa')"><i class="fas fa-expand"></i> Quick View</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-category-tag"><i class="fas fa-graduation-cap"></i> Academic Project</span>
+            <h3>Nanasa Learning Management System</h3>
+            <div class="tech-badges">
+              <span class="badge">Java</span>
+              <span class="badge">Spring Boot</span>
+              <span class="badge">React.js</span>
+              <span class="badge">MySQL</span>
+            </div>
+            <p>A comprehensive LMS platform facilitating interactive learning, course management, student grading, and backend data persistency.</p>
+            <div class="project-actions">
+              <button onclick="openProjectModal('nanasa')" class="btn primary magnetic-btn">View Details <i class="fas fa-arrow-right"></i></button>
+              <a href="https://github.com/Dasun-Gunasekara" target="_blank" rel="noopener noreferrer" class="btn outline magnetic-btn" aria-label="GitHub Repository">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Skill Gap Analyzer -->
+        <div class="project-item" data-category="mern" data-reveal="fade-up" data-delay="100">
+          <div class="project-image">
+            <img src="SkillGap Analysis Report Page.png" alt="Skill Gap Analyzer" loading="lazy" />
+            <div class="project-overlay">
+              <button class="btn-quick-view" onclick="openProjectModal('skillgap')"><i class="fas fa-expand"></i> Quick View</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-category-tag"><i class="fas fa-chart-line"></i> Full-Stack Web Platform</span>
+            <h3>Skill Gap Analyzer</h3>
+            <div class="tech-badges">
+              <span class="badge">React.js</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">Express.js</span>
+              <span class="badge">MongoDB</span>
+            </div>
+            <p>An end-to-end web platform designed to analyze user skills, identify competency gaps, and recommend tailored learning paths for career development.</p>
+            <div class="project-actions">
+              <button onclick="openProjectModal('skillgap')" class="btn primary magnetic-btn">View Details <i class="fas fa-arrow-right"></i></button>
+              <a href="https://github.com/Dasun-Gunasekara" target="_blank" rel="noopener noreferrer" class="btn outline magnetic-btn" aria-label="GitHub Repository">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Golden Palm Resort -->
+        <div class="project-item" data-category="java" data-reveal="fade-up" data-delay="200">
+          <div class="project-image">
+            <img src="goldenpalm.jpg" alt="Golden Palm Hotel Reservation System" loading="lazy" />
+            <div class="project-overlay">
+              <button class="btn-quick-view" onclick="openProjectModal('goldenpalm')"><i class="fas fa-expand"></i> Quick View</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-category-tag"><i class="fas fa-hotel"></i> Reservation Engine</span>
+            <h3>Golden Palm Hotel Reservation System</h3>
+            <div class="tech-badges">
+              <span class="badge">Java</span>
+              <span class="badge">Spring Boot</span>
+              <span class="badge">MySQL</span>
+            </div>
+            <p>A robust booking engine managing room availability, reservation logs, guest management, and efficient database interactions.</p>
+            <div class="project-actions">
+              <button onclick="openProjectModal('goldenpalm')" class="btn primary magnetic-btn">View Details <i class="fas fa-arrow-right"></i></button>
+              <a href="https://github.com/Dasun-Gunasekara" target="_blank" rel="noopener noreferrer" class="btn outline magnetic-btn" aria-label="GitHub Repository">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Finance Tracker -->
+        <div class="project-item" data-category="python" data-reveal="fade-up" data-delay="300">
+          <div class="project-image">
+            <img src="financetracker.jpg" alt="Personal Finance Tracker" loading="lazy" />
+            <div class="project-overlay">
+              <button class="btn-quick-view" onclick="openProjectModal('financetracker')"><i class="fas fa-expand"></i> Quick View</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-category-tag"><i class="fas fa-wallet"></i> Finance Web App</span>
+            <h3>Personal Finance Tracker</h3>
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">MongoDB</span>
+            </div>
+            <p>A lightweight personal finance management web application allowing real-time transaction logging, budget allocation, and expense tracking.</p>
+            <div class="project-actions">
+              <button onclick="openProjectModal('financetracker')" class="btn primary magnetic-btn">View Details <i class="fas fa-arrow-right"></i></button>
+              <a href="https://github.com/Dasun-Gunasekara" target="_blank" rel="noopener noreferrer" class="btn outline magnetic-btn" aria-label="GitHub Repository">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 data-reveal="fade-up">Let's Connect</h2>
+      <div class="contact-grid" data-reveal="fade-up">
+        
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+          <p class="intro-text">
+            I'm currently seeking Software Engineering Internship opportunities and open for collaboration. Feel free to reach out directly!
+          </p>
+
+          <div class="contact-detail-items">
+            <div class="contact-detail-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">
+                <span class="label">Email</span>
+                <a href="mailto:dimuthugunasekara07@gmail.com" class="val">dimuthugunasekara07@gmail.com</a>
+              </div>
+              <button onclick="copyToClipboard('dimuthugunasekara07@gmail.com', 'Email copied!')" class="btn-copy" title="Copy Email"><i class="fas fa-copy"></i></button>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-text">
+                <span class="label">Phone</span>
+                <a href="tel:+94702454624" class="val">+94 70 245 4624</a>
+              </div>
+              <button onclick="copyToClipboard('0702454624', 'Phone number copied!')" class="btn-copy" title="Copy Phone"><i class="fas fa-copy"></i></button>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-text">
+                <span class="label">GitHub</span>
+                <a href="https://github.com/Dasun-Gunasekara" target="_blank" rel="noopener noreferrer" class="val">github.com/Dasun-Gunasekara</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">
+                <span class="label">Location</span>
+                <span class="val">Colombo, Sri Lanka</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3>Send a Message</h3>
+          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" required placeholder="Internship Opportunity / Project Inquiry">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" required placeholder="Hello Dasun, I'd like to discuss..."></textarea>
+            </div>
+            <button type="submit" class="btn primary magnetic-btn full-width">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <p id="form-status" class="form-status-msg"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-overlay" onclick="closeProjectModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+      <div id="modal-body">
+        <!-- Content inserted dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast-notification"></div>
+
+  <footer>
+    <div class="footer-content">
+      <p>© 2026 Dasun Gunasekara • Built with Navy Blue Aesthetics & Clean Code</p>
+      <div class="footer-links">
+        <a href="#home">Back to Top <i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
